@@ -1,3 +1,5 @@
+Last updated: 2026-12-02
+
 # مكتبة langgraph للغة APL
 
 بناء وكلاء الذكاء الاصطناعي. كلمات عربية للغة APL تلف حزمة Python الحقيقية `langgraph`.
